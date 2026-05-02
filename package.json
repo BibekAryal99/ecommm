@@ -9,18 +9,31 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@clerk/nextjs": "^7.2.3",
+    "@stripe/stripe-js": "^9.2.0",
+    "isomorphic-dompurify": "^3.9.0",
+    "js-cookie": "^3.0.5",
+    "lucide-react": "^1.8.0",
+    "next": "^16.2.3",
+    "nodemailer": "^8.0.5",
     "react": "^18",
+    "react-confetti": "^6.4.0",
     "react-dom": "^18",
-    "next": "14.2.2"
+    "stripe": "^22.0.2",
+    "timeago.js": "^4.0.2",
+    "zod": "^4.3.6",
+    "zustand": "^5.0.12"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@types/js-cookie": "^3.0.6",
     "@types/node": "^20",
+    "@types/nodemailer": "^8.0.0",
     "@types/react": "^18",
     "@types/react-dom": "^18",
+    "eslint": "^8",
+    "eslint-config-next": "^16.2.3",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
-    "eslint": "^8",
-    "eslint-config-next": "14.2.2"
+    "typescript": "^5"
   }
 }
